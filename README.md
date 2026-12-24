@@ -1,4 +1,4 @@
-<h2>🌌 Fast-Track Your Success with <a hfref="https://github.com/dreamcraft-io">dreamcraft-io</a> - Get the Product Out, Craftly! 🌌</h2>
+<h2>🌌 Fast-Track Your Success with <a href="https://github.com/dreamcraft-io">dreamcraft-io</a> - Get the Product Out, Craftly! 🌌</h2>
 
 # Dragos Resetnic | CEO | Expedient Team Leader
 
